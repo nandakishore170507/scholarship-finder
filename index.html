@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find Scholarships | Scholarship Finder</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #172033;
+      background: #f4f7fb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 48px 20px;
+    }
+
+    main {
+      width: min(100%, 620px);
+      margin: 0 auto;
+      padding: 36px;
+      border: 1px solid #e1e7f0;
+      border-radius: 20px;
+      background: #fff;
+      box-shadow: 0 16px 48px rgb(22 43 77 / 8%);
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: #2764c5;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.8rem, 5vw, 2.4rem);
+      letter-spacing: -0.04em;
+    }
+
+    .intro {
+      margin: 12px 0 28px;
+      color: #5c677a;
+      line-height: 1.6;
+    }
+
+    form {
+      display: grid;
+      gap: 20px;
+    }
+
+    .field {
+      display: grid;
+      gap: 8px;
+    }
+
+    label {
+      font-size: 0.95rem;
+      font-weight: 650;
+    }
+
+    input,
+    select {
+      width: 100%;
+      min-height: 48px;
+      padding: 10px 12px;
+      border: 1px solid #cbd4e1;
+      border-radius: 9px;
+      background: #fff;
+      color: inherit;
+      font: inherit;
+    }
+
+    input:focus,
+    select:focus {
+      border-color: #2764c5;
+      outline: 3px solid rgb(39 100 197 / 18%);
+    }
+
+    button {
+      min-height: 50px;
+      margin-top: 4px;
+      border: 0;
+      border-radius: 9px;
+      background: #215ab4;
+      color: #fff;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #194b99;
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 24px 14px;
+      }
+
+      main {
+        padding: 26px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Scholarship Finder</p>
+    <h1>Find scholarships for you</h1>
+    <p class="intro">Enter a few details to find scholarships that match your studies and eligibility.</p>
+
+    <form action="#" method="get">
+      <div class="field">
+        <label for="category">Category</label>
+        <select id="category" name="category" required>
+          <option value="" selected disabled>Select your category</option>
+          <option value="general">General</option>
+          <option value="sc">Scheduled Caste (SC)</option>
+          <option value="st">Scheduled Tribe (ST)</option>
+          <option value="obc">Other Backward Class (OBC)</option>
+          <option value="ebc">Economically Backward Class (EBC)</option>
+          <option value="minority">Minority</option>
+          <option value="disability">Person with disability</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="income">Annual family income (INR)</label>
+        <input id="income" name="income" type="number" min="0" step="1000" inputmode="numeric" placeholder="e.g. 250000" required>
+      </div>
+
+      <div class="field">
+        <label for="course">Course or level of study</label>
+        <select id="course" name="course" required>
+          <option value="" selected disabled>Select your course or study level</option>
+          <option value="school">School</option>
+          <option value="intermediate">Intermediate</option>
+          <option value="iti">ITI</option>
+          <option value="diploma">Diploma</option>
+          <option value="undergraduate">Undergraduate degree</option>
+          <option value="postgraduate">Postgraduate degree</option>
+          <option value="doctoral">Doctoral studies</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="state">State</label>
+        <select id="state" name="state" required>
+          <option value="" selected disabled>Select your state</option>
+          <option value="andhra-pradesh">Andhra Pradesh</option>
+          <option value="telangana">Telangana</option>
+        </select>
+      </div>
+
+      <button type="submit">Search scholarships</button>
+    </form>
+  </main>
+</body>
+</html>
