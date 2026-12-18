@@ -10,15 +10,22 @@ body {
 }
 
 main {
-  max-width: 620px;
+  max-width: 900px;
   margin: 0 auto;
+  padding: 24px;
+}
+
+input,
+select {
+  max-width: 100%;
+  font-size: 16px;
 }
 
 nav {
   display: flex;
   flex-direction: row;
   gap: 16px;
-  max-width: 620px;
+  max-width: 900px;
   margin: 0 auto 20px;
 }
 
