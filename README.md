@@ -1,5 +1,7 @@
 # Scholarship Finder
 
+**Live site:** [Open Scholarship Finder](https://nandakishore170507.github.io/scholarship-finder/)
+
 Scholarship Finder helps students and parents in Andhra Pradesh and Telangana find scholarships they might otherwise miss.
 
 ## Features
