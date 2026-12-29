@@ -4,9 +4,13 @@ const income = params.get("income");
 const level = params.get("level");
 const state = params.get("state");
 
-const results = category
+let results = category
   ? scholarships.filter(s => s.categories.includes(category))
   : scholarships;
+
+if (income !== null && income !== "" && !isNaN(Number(income))) {
+  results = results.filter(s => s.income_limit_lakh == null || Number(income) / 100000 <= s.income_limit_lakh);
+}
 
 const displayCategory = {
   general: "General",
