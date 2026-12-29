@@ -12,6 +12,14 @@ if (income !== null && income !== "" && !isNaN(Number(income))) {
   results = results.filter(s => s.income_limit_lakh == null || Number(income) / 100000 <= s.income_limit_lakh);
 }
 
+if (state) {
+  results = results.filter(s => s.state === state || s.state === "India");
+}
+
+if (level) {
+  results = results.filter(s => s.levels.includes(level));
+}
+
 const displayCategory = {
   general: "General",
   bc: "BC",

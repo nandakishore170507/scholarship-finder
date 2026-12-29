@@ -1,7 +1,7 @@
 const scholarships = [
   {
     name: "AICTE - Swanath Scholarship Scheme (Technical Degree)",
-    state: "Andhra Pradesh; Telangana",
+    state: "India",
     categories: ["General", "BC", "EBC", "SC", "ST", "Minority"],
     levels: ["Degree", "B.Tech"],
     income_limit_lakh: 8,
@@ -12,7 +12,7 @@ const scholarships = [
   },
   {
     name: "AICTE - Pragati Scholarship Scheme for Girl Students (Technical Degree)",
-    state: "Andhra Pradesh; Telangana",
+    state: "India",
     categories: ["General", "BC", "EBC", "SC", "ST", "Minority"],
     levels: ["Degree", "B.Tech"],
     income_limit_lakh: 8,
@@ -23,7 +23,7 @@ const scholarships = [
   },
   {
     name: "AICTE - Pragati Scholarship Scheme for Girl Students (Technical Diploma)",
-    state: "Andhra Pradesh; Telangana",
+    state: "India",
     categories: ["General", "BC", "EBC", "SC", "ST", "Minority"],
     levels: ["Diploma"],
     income_limit_lakh: 8,
@@ -34,7 +34,7 @@ const scholarships = [
   },
   {
     name: "AICTE - Saksham Scholarship Scheme for Specially Abled Students (Technical Diploma)",
-    state: "Andhra Pradesh; Telangana",
+    state: "India",
     categories: ["General", "BC", "EBC", "SC", "ST", "Minority"],
     levels: ["Diploma"],
     income_limit_lakh: 8,
@@ -45,7 +45,7 @@ const scholarships = [
   },
   {
     name: "AICTE - Saksham Scholarship Scheme for Specially Abled Students (Technical Degree)",
-    state: "Andhra Pradesh; Telangana",
+    state: "India",
     categories: ["General", "BC", "EBC", "SC", "ST", "Minority"],
     levels: ["Degree", "B.Tech"],
     income_limit_lakh: 8,
@@ -56,7 +56,7 @@ const scholarships = [
   },
   {
     name: "AICTE - Swanath Scholarship Scheme (Technical Diploma)",
-    state: "Andhra Pradesh; Telangana",
+    state: "India",
     categories: ["General", "BC", "EBC", "SC", "ST", "Minority"],
     levels: ["Diploma"],
     income_limit_lakh: 8,
@@ -67,7 +67,7 @@ const scholarships = [
   },
   {
     name: "PM-USP Central Sector Scheme of Scholarship for College and University Students",
-    state: "Andhra Pradesh; Telangana",
+    state: "India",
     categories: ["General", "BC", "EBC", "SC", "ST", "Minority"],
     levels: ["Degree", "B.Tech", "PG"],
     income_limit_lakh: 4.5,
@@ -78,7 +78,7 @@ const scholarships = [
   },
   {
     name: "PM YASASVI Top Class Education in Schools for OBC, EBC and DNT Students",
-    state: "Andhra Pradesh; Telangana",
+    state: "India",
     categories: ["BC", "EBC", "DNT"],
     levels: ["School"],
     income_limit_lakh: 2.5,
@@ -89,7 +89,7 @@ const scholarships = [
   },
   {
     name: "PM YASASVI Top Class Education in College for OBC, EBC and DNT Students",
-    state: "Andhra Pradesh; Telangana",
+    state: "India",
     categories: ["BC", "EBC", "DNT"],
     levels: ["Degree", "B.Tech", "PG"],
     income_limit_lakh: 2.5,
@@ -100,7 +100,7 @@ const scholarships = [
   },
   {
     name: "Post Matric Scholarship for Students with Disabilities",
-    state: "Andhra Pradesh; Telangana",
+    state: "India",
     categories: ["General", "BC", "EBC", "SC", "ST", "Minority"],
     levels: ["Post-matric", "Diploma", "Degree", "B.Tech", "PG"],
     income_limit_lakh: 2.5,
@@ -111,7 +111,7 @@ const scholarships = [
   },
   {
     name: "Scholarship For Top Class Education For Students With Disabilities",
-    state: "Andhra Pradesh; Telangana",
+    state: "India",
     categories: ["General", "BC", "EBC", "SC", "ST", "Minority"],
     levels: ["Degree", "B.Tech", "PG"],
     income_limit_lakh: 8,
@@ -122,7 +122,7 @@ const scholarships = [
   },
   {
     name: "Pre Matric Scholarship For Students With Disabilities",
-    state: "Andhra Pradesh; Telangana",
+    state: "India",
     categories: ["General", "BC", "EBC", "SC", "ST", "Minority"],
     levels: ["Pre-matric", "School"],
     income_limit_lakh: 2.5,
@@ -133,7 +133,7 @@ const scholarships = [
   },
   {
     name: "National Means Cum Merit Scholarship",
-    state: "Andhra Pradesh; Telangana",
+    state: "India",
     categories: ["General", "BC", "EBC", "SC", "ST", "Minority"],
     levels: ["School"],
     income_limit_lakh: 3.5,
@@ -144,7 +144,7 @@ const scholarships = [
   },
   {
     name: "Central Sector Scholarship Of Top Class Education For SC Students",
-    state: "Andhra Pradesh; Telangana",
+    state: "India",
     categories: ["SC"],
     levels: ["Degree", "B.Tech", "PG"],
     income_limit_lakh: 8,
