@@ -48,12 +48,46 @@ document.querySelector("#search-summary").textContent = `Category: ${displayCate
 document.querySelector("#results-count").textContent = `${results.length} scholarship${results.length === 1 ? "" : "s"} found.`;
 
 const resultsBody = document.querySelector("#results");
+if (results.length === 0) {
+  const row = document.createElement("tr");
+  const cell = document.createElement("td");
+  cell.colSpan = 4;
+  cell.textContent = "No scholarships found. Try changing your answers.";
+  row.append(cell);
+  resultsBody.append(row);
+}
+
 for (const scholarship of results) {
   const row = document.createElement("tr");
-  for (const value of [scholarship.name, scholarship.window_text, scholarship.status, scholarship.official_url]) {
-    const cell = document.createElement("td");
-    cell.textContent = value;
-    row.append(cell);
-  }
+
+  const nameCell = document.createElement("td");
+  const name = document.createElement("strong");
+  name.textContent = scholarship.name;
+  const benefit = document.createElement("div");
+  benefit.textContent = scholarship.benefit;
+  nameCell.append(name, benefit);
+  row.append(nameCell);
+
+  const windowCell = document.createElement("td");
+  windowCell.textContent = scholarship.window_text;
+  row.append(windowCell);
+
+  const statusCell = document.createElement("td");
+  const badge = document.createElement("span");
+  badge.className = `badge ${scholarship.status}`;
+  badge.textContent = scholarship.status[0].toUpperCase() + scholarship.status.slice(1);
+  statusCell.append(badge);
+  row.append(statusCell);
+
+  const linkCell = document.createElement("td");
+  const link = document.createElement("a");
+  const officialUrl = scholarship.official_url;
+  link.href = /^https?:\/\//i.test(officialUrl) ? officialUrl : "#";
+  link.target = "_blank";
+  link.rel = "noopener";
+  link.textContent = "Official site";
+  linkCell.append(link);
+  row.append(linkCell);
+
   resultsBody.append(row);
 }
