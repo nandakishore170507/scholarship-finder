@@ -152,5 +152,49 @@ const scholarships = [
     window_text: "Applications closed 2026-12-11",
     status: "closed",
     official_url: "https://scholarships.gov.in/public/schemeGuidelines/Top_Class_Education_Scheme_2018.pdf"
+  },
+  {
+    name: "Financial Assistance for Education to Wards of Beedi/Cine/IOMC/LSDM Workers - Pre-Matric",
+    state: "India",
+    categories: ["General", "BC", "EBC", "SC", "ST", "Minority"],
+    levels: ["Pre-matric", "School"],
+    income_limit_lakh: 2.52,
+    benefit: "Education assistance; amount depends on class",
+    window_text: "Applications closed 2026-10-31",
+    status: "closed",
+    official_url: "https://scholarships.gov.in/public/schemeGuidelines/Labour_Ministry_Guidelines_of_scholarhsips%20schemes.pdf"
+  },
+  {
+    name: "Financial Assistance for Education to Wards of Beedi/Cine/IOMC/LSDM Workers - Post-Matric",
+    state: "India",
+    categories: ["General", "BC", "EBC", "SC", "ST", "Minority"],
+    levels: ["Post-matric", "Diploma", "Degree", "B.Tech", "PG"],
+    income_limit_lakh: 2.52,
+    benefit: "Education assistance; amount depends on course",
+    window_text: "Applications open through 2026-12-31",
+    status: "open",
+    official_url: "https://scholarships.gov.in/public/schemeGuidelines/Labour_Ministry_Guidelines_of_scholarhsips%20schemes.pdf"
+  },
+  {
+    name: "Free Coaching for SCs, OBCs and Beneficiaries of PM CARES Children Scheme",
+    state: "India",
+    categories: ["SC", "BC"],
+    levels: ["School", "Degree", "PG"],
+    income_limit_lakh: 8,
+    benefit: "Course fee and stipend up to INR 4,000 per month",
+    window_text: "Applications open through 2026-12-31",
+    status: "open",
+    official_url: "https://scholarships.gov.in/public/schemeGuidelines/guid_3108.pdf"
+  },
+  {
+    name: "National Fellowship and Scholarship for Higher Education of ST Students - Scholarship",
+    state: "India",
+    categories: ["ST"],
+    levels: ["Degree", "B.Tech", "PG"],
+    income_limit_lakh: 6,
+    benefit: "Funding for eligible courses at notified premier institutes",
+    window_text: "Applications open through 2026-12-31",
+    status: "open",
+    official_url: "https://scholarships.gov.in/public/schemeGuidelines/tribalfellowshipguideline.pdf"
   }
 ];
